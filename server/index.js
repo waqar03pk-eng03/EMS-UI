@@ -9,6 +9,7 @@ const { requireAuth } = require('./middleware/auth');
 const authRoutes = require('./routes/auth');
 const categoryRoutes = require('./routes/categories');
 const eventRoutes = require('./routes/events');
+const chatRoutes = require('./routes/chat');
 const { notFound, errorHandler } = require('./middleware/errorHandler');
 
 if (!process.env.JWT_SECRET || process.env.JWT_SECRET.length < 32) {
@@ -32,6 +33,7 @@ app.use('/api/auth', authRoutes);
 app.get('/api/config', requireAuth, (req, res) => res.json(getBilling()));
 app.use('/api/categories', categoryRoutes);
 app.use('/api/events', eventRoutes);
+app.use('/api/chat', chatRoutes);
 
 app.use(notFound);
 app.use(errorHandler);

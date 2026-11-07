@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link, Route, Routes } from 'react-router-dom';
 import NavBar from './components/NavBar';
+import ChatBot from './components/ChatBot';
 import ProtectedRoute from './auth/ProtectedRoute';
 import Home from './pages/Home';
 import About from './pages/About';
@@ -41,6 +42,7 @@ export default function App() {
       <footer className="ems-footer">
         <div className="container">Eventide, event management</div>
       </footer>
+      <ChatBot />
     </div>
   );
 }

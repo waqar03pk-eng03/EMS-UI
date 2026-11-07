@@ -154,3 +154,45 @@ a, .btn-link { color: var(--ink-soft); }
 }
 .ems-pay-option.selected { border-color: var(--brass); box-shadow: 0 0 0 2px rgba(232, 163, 61, .3); }
 .ems-pay-option .form-check-label { cursor: pointer; width: 100%; }
+
+/* Chat assistant */
+.ems-chat-toggle {
+  position: fixed; right: 1.25rem; bottom: 1.25rem; z-index: 1040;
+  background: var(--brass); color: var(--ink); font-weight: 600; border: 0;
+  border-radius: 999px; padding: .7rem 1.25rem; box-shadow: 0 6px 18px rgba(42, 24, 56, .3);
+}
+.ems-chat-toggle:hover { background: #f1b455; }
+.ems-chat {
+  position: fixed; right: 1.25rem; bottom: 4.5rem; z-index: 1040;
+  width: min(92vw, 24rem); height: min(75vh, 34rem);
+  display: flex; flex-direction: column; background: var(--card);
+  border: 1px solid var(--line); border-radius: 12px; overflow: hidden;
+  box-shadow: 0 14px 40px rgba(42, 24, 56, .3);
+}
+.ems-chat-head {
+  background: var(--ink); color: #fff; padding: .75rem 1rem;
+  display: flex; justify-content: space-between; align-items: center;
+  font-family: 'Bricolage Grotesque', 'Segoe UI', Helvetica, Arial, sans-serif;
+}
+.ems-chat-close { background: none; border: 0; color: #fff; font-size: 1.5rem; line-height: 1; padding: 0 .25rem; }
+.ems-chat-body { flex: 1; overflow-y: auto; padding: 1rem; background: var(--paper); }
+.ems-chat-msg { margin-bottom: .75rem; display: flex; flex-direction: column; }
+.ems-chat-msg.user { align-items: flex-end; }
+.ems-chat-msg.assistant { align-items: flex-start; }
+.ems-chat-bubble {
+  max-width: 88%; padding: .55rem .8rem; border-radius: 12px;
+  white-space: pre-line; overflow-wrap: anywhere; font-size: .95rem;
+}
+.ems-chat-msg.user .ems-chat-bubble { background: var(--brass); color: var(--ink); border-bottom-right-radius: 3px; }
+.ems-chat-msg.assistant .ems-chat-bubble { background: #fff; border: 1px solid var(--line); border-bottom-left-radius: 3px; }
+.ems-chat-topics { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .5rem; }
+.ems-chat-chip {
+  background: #fff; border: 1px solid var(--ink-soft); color: var(--ink-soft);
+  border-radius: 999px; padding: .25rem .75rem; font-size: .85rem;
+}
+.ems-chat-chip:hover { background: var(--ink-soft); color: #fff; }
+.ems-chat-form { display: flex; padding: .75rem; border-top: 1px solid var(--line); background: #fff; }
+.ems-chat-form .form-control:focus { border-color: var(--brass); box-shadow: 0 0 0 .2rem rgba(232, 163, 61, .3); }
+@media (max-width: 575px) {
+  .ems-chat { right: .5rem; left: .5rem; width: auto; bottom: 4.25rem; }
+}

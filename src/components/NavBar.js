@@ -44,7 +44,7 @@ export default function NavBar() {
       <div className="container">
         <Link className="navbar-brand ems-brand" to="/">
           <span className="ems-brand-mark" aria-hidden="true" />
-          Eventide
+          EventsOrganizer
         </Link>
 
         <button
