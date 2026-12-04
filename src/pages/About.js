@@ -4,6 +4,39 @@ export default function About() {
   return (
     <div className="row">
       <div className="col-lg-8">
+
+
+<section class="about">
+
+    <div class="about-content">
+
+        <h4>ABOUT OUR COMPANY</h4>
+
+        <h1>
+            We Make Your Events
+            <span>Extraordinary</span>
+        </h1>
+
+        <p>
+            Welcome to our Event Management Company!
+            We organize weddings, birthday parties,
+            corporate events and special celebrations.
+
+            Our goal is to make your special moments
+            beautiful, memorable and unforgettable.
+        </p>
+
+
+    </div>
+
+          
+
+
+</section>
+
+
+
+
         <h1 className="ems-h1">About Eventide</h1>
         <p className="lead">
           Eventide helps organisers plan events, set up tickets and keep every booking in one place.

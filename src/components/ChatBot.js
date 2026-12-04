@@ -87,7 +87,7 @@ export default function ChatBot() {
       {open && (
         <section className="ems-chat" role="dialog" aria-label="Eventide assistant" onKeyDown={e => e.key === 'Escape' && setOpen(false)}>
           <header className="ems-chat-head">
-            <strong>Eventide assistant</strong>
+            <strong>Events assistant</strong>
             <button type="button" className="ems-chat-close" aria-label="Close chat" onClick={() => setOpen(false)}>×</button>
           </header>
 

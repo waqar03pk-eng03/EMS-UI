@@ -196,3 +196,91 @@ a, .btn-link { color: var(--ink-soft); }
 @media (max-width: 575px) {
   .ems-chat { right: .5rem; left: .5rem; width: auto; bottom: 4.25rem; }
 }
+
+
+
+/* ABOUT US SECTION */
+
+.about {
+    width: 100%;
+    min-height: 500px;
+
+    background-image:
+        linear-gradient(
+            rgba(0, 0, 0, 0.65),
+            rgba(0, 0, 0, 0.65)
+        ),
+        url("https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=1600");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+
+    padding: 60px;
+    box-sizing: border-box;
+}
+
+/* TEXT CONTENT */
+
+.about-content {
+    max-width: 650px;
+    color: white;
+}
+
+.about-content h4 {
+    color: #d6ad68;
+    letter-spacing: 3px;
+}
+
+.about-content h1 {
+    font-size: 45px;
+    line-height: 1.3;
+}
+
+.about-content h1 span {
+    color: #d6ad68;
+    display: block;
+}
+
+.about-content p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #eeeeee;
+    margin-bottom: 30px;
+}
+
+/* BUTTON */
+
+.about-btn {
+    background: #d6ad68;
+    color: black;
+    padding: 14px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.about-btn:hover {
+    background: white;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .about {
+        padding: 35px 20px;
+        min-height: 450px;
+    }
+
+    .about-content h1 {
+        font-size: 32px;
+    }
+
+    .about-content p {
+        font-size: 14px;
+    }
+
+}
